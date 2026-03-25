@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Droby", "Droby\Droby.vcxproj", "{3F70095C-911B-4FF8-8E23-35BF2DFEB802}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Debug|x64.ActiveCfg = Debug|x64
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Debug|x64.Build.0 = Debug|x64
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Debug|x86.ActiveCfg = Debug|Win32
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Debug|x86.Build.0 = Debug|Win32
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Release|x64.ActiveCfg = Release|x64
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Release|x64.Build.0 = Release|x64
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Release|x86.ActiveCfg = Release|Win32
+		{3F70095C-911B-4FF8-8E23-35BF2DFEB802}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12BE3C98-2A32-444E-A017-3917B960EA2C}
+	EndGlobalSection
+EndGlobal
